@@ -1,0 +1,4 @@
+validate-skills:
+  image: python:3.13-slim
+  script:
+    - python3 scripts/validate_skills.py

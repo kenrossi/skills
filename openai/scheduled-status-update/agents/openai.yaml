@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scheduled Status Update"
+  short_description: "Configure recurring multi-source status reports"
+  default_prompt: "Use $scheduled-status-update to configure a recurring status report."
